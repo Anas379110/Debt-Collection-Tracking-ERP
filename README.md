@@ -65,3 +65,12 @@ cd backend && SECRET_KEY=test DEBUG=True REDIS_URL=locmem://local python manage.
 | `NUXT_PUBLIC_API_BASE_URL` | Frontend → API base URL (build arg) |
 
 Original concept notes stay in [TECHSTACK.md](./TECHSTACK.md).
+
+## Live deployment
+
+| Component | Platform | URL |
+| --- | --- | --- |
+| Backend API (Django + DRF, Docker) | Render | https://debt-collection-api.onrender.com/api/v1/ |
+| API health check | Render | https://debt-collection-api.onrender.com/api/v1/health/ |
+
+Frontend hosting details are added here once the frontend deployment is verified live.
