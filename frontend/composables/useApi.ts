@@ -45,7 +45,12 @@ export function useApi() {
   async function request<T = any>(path: string, options: RequestInit = {}): Promise<T> {
     const resp = await raw(path, options);
     if (!resp.ok) throw new ApiError(resp.status, await resp.text());
-    return resp.json() as Promise<T>;
+    const data = await resp.json();
+    // DRF PageNumberPagination wraps lists in {count, next, previous, results}; unwrap to the array.
+    if (data && typeof data === "object" && !Array.isArray(data) && Array.isArray(data.results) && typeof data.count === "number") {
+      return data.results as T;
+    }
+    return data as T;
   }
 
   async function download(path: string, filename: string) {
