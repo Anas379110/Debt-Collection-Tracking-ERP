@@ -25,6 +25,14 @@ export default defineNuxtConfig({
     head: {
       title: "نظام تتبع تحصيل الديون — Debt Collection & Recovery ERP",
       meta: [
+        { property: "og:type", content: "website" },
+        { property: "og:title", content: "نظام تتبع تحصيل الديون — Debt Collection & Recovery ERP" },
+        { property: "og:description", content: "نظام تتبع تحصيل الديون: ديون وخطط سداد وأقساط وتنبيهات تأخر وتقارير أعمار الديون — بالعربية والإنجليزية." },
+        { property: "og:image", content: "https://debt-collection-tracking-erp.vercel.app/og.png" },
+        { property: "og:image:width", content: "1200" },
+        { property: "og:image:height", content: "630" },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:image", content: "https://debt-collection-tracking-erp.vercel.app/og.png" },
         { name: "theme-color", content: "#16324F" },
         { name: "description", content: "نظام تتبع تحصيل الديون: ديون وخطط سداد وأقساط وتنبيهات تأخر وتقارير أعمار الديون — بالعربية والإنجليزية." },
         { name: "mobile-web-app-capable", content: "yes" },
