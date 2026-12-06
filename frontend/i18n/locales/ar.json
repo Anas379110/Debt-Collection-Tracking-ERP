@@ -1,0 +1,136 @@
+{
+  "app": {
+    "name": "نظام تحصيل الديون",
+    "tagline": "ديون وخطط سداد وتحصيل مرحلي"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "debts": "الديون",
+    "customers": "العملاء",
+    "agents": "المحصّلون",
+    "alerts": "التنبيهات",
+    "reports": "التقارير",
+    "logout": "تسجيل الخروج"
+  },
+  "auth": {
+    "title": "سجّل الدخول لإدارة التحصيل",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "submit": "دخول",
+    "error": "اسم المستخدم أو كلمة المرور غير صحيحة"
+  },
+  "common": {
+    "loading": "جارٍ التحميل...",
+    "name": "الاسم",
+    "phone": "الهاتف",
+    "email": "البريد",
+    "status": "الحالة",
+    "actions": "إجراءات",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "amount": "المبلغ",
+    "date": "التاريخ",
+    "notes": "ملاحظات",
+    "none": "لا سجلات بعد",
+    "search": "بحث",
+    "address": "العنوان",
+    "total": "الإجمالي"
+  },
+  "dashboard": {
+    "title": "لوحة التحصيل",
+    "customers": "العملاء",
+    "agents": "المحصّلون",
+    "open_debts": "ديون مفتوحة",
+    "outstanding_total": "إجمالي المتبقي",
+    "overdue_debts": "ديون متأخرة",
+    "outstanding_overdue": "مبلغ المتأخرات",
+    "due_this_week": "مستحق هذا الأسبوع",
+    "collected_this_month": "المحصَّل هذا الشهر",
+    "open_alerts": "تنبيهات مفتوحة",
+    "active_plans": "خطط نشطة",
+    "broken_plans": "خطط متعثرة"
+  },
+  "customers": {
+    "title": "العملاء",
+    "add": "إضافة عميل",
+    "agent": "المحصّل",
+    "open_debt": "الدين المفتوح",
+    "added": "أُضيف العميل"
+  },
+  "agents": {
+    "title": "محصّلو الديون",
+    "add": "إضافة محصّل",
+    "active": "نشط",
+    "added": "أُضيف المحصّل"
+  },
+  "debts": {
+    "title": "الديون",
+    "add": "إضافة دين",
+    "reference": "المرجع",
+    "customer": "العميل",
+    "principal": "أصل الدين",
+    "issue_date": "تاريخ الإصدار",
+    "due_date": "تاريخ الاستحقاق",
+    "paid": "المدفوع",
+    "outstanding": "المتبقي",
+    "days_overdue": "أيام التأخر",
+    "added": "أُضيف الدين",
+    "details": "التفاصيل",
+    "payments": "الدفعات",
+    "plans": "خطط السداد",
+    "add_payment": "تسجيل دفعة",
+    "payment_added": "سُجّلت الدفعة",
+    "create_plan": "إنشاء خطة سداد",
+    "plan_created": "أُنشئت خطة السداد",
+    "installments_count": "عدد الأقساط",
+    "start_date": "تاريخ البدء",
+    "write_off": "شطب الدين",
+    "written_off": "شُطب الدين",
+    "confirm_write_off": "شطب هذا الدين؟ يعني اعتباره معدوم التحصيل.",
+    "method": "الطريقة",
+    "installment": "القسط (اختياري)",
+    "paid_on": "تاريخ الدفع"
+  },
+  "status": {
+    "open": "مفتوح",
+    "partial": "مدفوع جزئياً",
+    "settled": "مسدَّد",
+    "written_off": "مشطوب",
+    "active": "نشطة",
+    "completed": "مكتملة",
+    "broken": "متعثرة",
+    "pending": "معلق",
+    "paid": "مدفوع",
+    "overdue": "متأخر",
+    "dismissed": "مُهمل"
+  },
+  "method": {
+    "cash": "نقداً",
+    "transfer": "تحويل بنكي",
+    "card": "بطاقة",
+    "other": "أخرى"
+  },
+  "alerts": {
+    "title": "تنبيهات التحصيل",
+    "generate": "فحص المتأخرات الآن",
+    "generated": "اكتمل فحص المتأخرات",
+    "dismiss": "إهمال",
+    "kind_due_soon": "قسط يقترب استحقاقه",
+    "kind_overdue": "متأخر",
+    "kind_broken_plan": "خطة متعثرة",
+    "due_date": "تاريخ الاستحقاق",
+    "message": "الرسالة",
+    "dismissed": "أُهمل التنبيه"
+  },
+  "reports": {
+    "title": "تقرير أعمار الديون",
+    "customer": "العميل",
+    "agent": "المحصّل",
+    "b_0_30": "0-30 يوماً",
+    "b_31_60": "31-60 يوماً",
+    "b_61_90": "61-90 يوماً",
+    "b_90p": "أكثر من 90 يوماً",
+    "download_csv": "تنزيل CSV"
+  }
+}

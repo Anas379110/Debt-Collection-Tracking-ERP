@@ -1,0 +1,136 @@
+{
+  "app": {
+    "name": "Debt Recovery ERP",
+    "tagline": "Debts, payment plans and staged recovery"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "debts": "Debts",
+    "customers": "Customers",
+    "agents": "Agents",
+    "alerts": "Alerts",
+    "reports": "Reports",
+    "logout": "Log out"
+  },
+  "auth": {
+    "title": "Sign in to manage collections",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "error": "Invalid username or password"
+  },
+  "common": {
+    "loading": "Loading...",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "Email",
+    "status": "Status",
+    "actions": "Actions",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "amount": "Amount",
+    "date": "Date",
+    "notes": "Notes",
+    "none": "No records yet",
+    "search": "Search",
+    "address": "Address",
+    "total": "Total"
+  },
+  "dashboard": {
+    "title": "Collections dashboard",
+    "customers": "Customers",
+    "agents": "Agents",
+    "open_debts": "Open debts",
+    "outstanding_total": "Outstanding total",
+    "overdue_debts": "Overdue debts",
+    "outstanding_overdue": "Overdue amount",
+    "due_this_week": "Due this week",
+    "collected_this_month": "Collected this month",
+    "open_alerts": "Open alerts",
+    "active_plans": "Active plans",
+    "broken_plans": "Broken plans"
+  },
+  "customers": {
+    "title": "Customers",
+    "add": "Add customer",
+    "agent": "Agent",
+    "open_debt": "Open debt",
+    "added": "Customer added"
+  },
+  "agents": {
+    "title": "Collection agents",
+    "add": "Add agent",
+    "active": "Active",
+    "added": "Agent added"
+  },
+  "debts": {
+    "title": "Debts",
+    "add": "Add debt",
+    "reference": "Reference",
+    "customer": "Customer",
+    "principal": "Principal",
+    "issue_date": "Issue date",
+    "due_date": "Due date",
+    "paid": "Paid",
+    "outstanding": "Outstanding",
+    "days_overdue": "Days overdue",
+    "added": "Debt added",
+    "details": "Details",
+    "payments": "Payments",
+    "plans": "Payment plans",
+    "add_payment": "Record payment",
+    "payment_added": "Payment recorded",
+    "create_plan": "Create payment plan",
+    "plan_created": "Payment plan created",
+    "installments_count": "Installments",
+    "start_date": "Start date",
+    "write_off": "Write off",
+    "written_off": "Debt written off",
+    "confirm_write_off": "Write off this debt? This marks it uncollectible.",
+    "method": "Method",
+    "installment": "Installment (optional)",
+    "paid_on": "Paid on"
+  },
+  "status": {
+    "open": "Open",
+    "partial": "Partially paid",
+    "settled": "Settled",
+    "written_off": "Written off",
+    "active": "Active",
+    "completed": "Completed",
+    "broken": "Broken",
+    "pending": "Pending",
+    "paid": "Paid",
+    "overdue": "Overdue",
+    "dismissed": "Dismissed"
+  },
+  "method": {
+    "cash": "Cash",
+    "transfer": "Bank transfer",
+    "card": "Card",
+    "other": "Other"
+  },
+  "alerts": {
+    "title": "Collection alerts",
+    "generate": "Check for overdue now",
+    "generated": "Overdue check finished",
+    "dismiss": "Dismiss",
+    "kind_due_soon": "Installment due soon",
+    "kind_overdue": "Overdue",
+    "kind_broken_plan": "Broken plan",
+    "due_date": "Due date",
+    "message": "Message",
+    "dismissed": "Alert dismissed"
+  },
+  "reports": {
+    "title": "Debt aging report",
+    "customer": "Customer",
+    "agent": "Agent",
+    "b_0_30": "0-30 days",
+    "b_31_60": "31-60 days",
+    "b_61_90": "61-90 days",
+    "b_90p": "90+ days",
+    "download_csv": "Download CSV"
+  }
+}
